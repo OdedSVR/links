@@ -61,7 +61,7 @@
     {
       "user_id": 103807498,
       "username": "Macabitelaviv",
-      "quantity": 30
+      "quantity": 40
     },
     {
       "user_id": 8692852,
@@ -84,11 +84,6 @@
       "quantity": 15
     },
     {
-      "user_id": 86976233,
-      "username": "LiorsLife",
-      "quantity": 10
-    },
-    {
       "user_id": 99952204,
       "username": "benic1",
       "quantity": 10
@@ -102,6 +97,11 @@
       "user_id": 83913673,
       "username": "Oliverremez",
       "quantity": 10
+    },
+    {
+      "user_id": 86976233,
+      "username": "LiorsLife",
+      "quantity": 10
     }
   ],
   "gifts_week_enabled": true,
@@ -109,7 +109,7 @@
     {
       "user_id": 102754372,
       "username": "Mar_Alpha",
-      "quantity": 289
+      "quantity": 290
     },
     {
       "user_id": 79717253,
@@ -124,7 +124,7 @@
     {
       "user_id": 103807498,
       "username": "Macabitelaviv",
-      "quantity": 115
+      "quantity": 125
     },
     {
       "user_id": 83913673,
