@@ -76,12 +76,22 @@
     {
       "user_id": 76777606,
       "username": "vortex_svr",
-      "quantity": 18
+      "quantity": 19
     },
     {
       "user_id": 79717253,
       "username": "OmriMizrahi",
-      "quantity": 15
+      "quantity": 16
+    },
+    {
+      "user_id": 77249287,
+      "username": "Redeye1yt",
+      "quantity": 11
+    },
+    {
+      "user_id": 77756704,
+      "username": "Nadavbenyair",
+      "quantity": 10
     },
     {
       "user_id": 99952204,
@@ -92,24 +102,39 @@
       "user_id": 78520501,
       "username": "Adiel2007",
       "quantity": 10
-    },
-    {
-      "user_id": 83913673,
-      "username": "Oliverremez",
-      "quantity": 10
-    },
-    {
-      "user_id": 86976233,
-      "username": "LiorsLife",
-      "quantity": 10
     }
   ],
   "gifts_week_enabled": true,
   "gifts_month": [
     {
+      "user_id": 77249287,
+      "username": "Redeye1yt",
+      "quantity": 11
+    },
+    {
+      "user_id": 77756704,
+      "username": "Nadavbenyair",
+      "quantity": 10
+    },
+    {
       "user_id": 83580050,
       "username": "rotev",
       "quantity": 3
+    },
+    {
+      "user_id": 1557665,
+      "username": "SaTla",
+      "quantity": 1
+    },
+    {
+      "user_id": 76777606,
+      "username": "vortex_svr",
+      "quantity": 1
+    },
+    {
+      "user_id": 79717253,
+      "username": "OmriMizrahi",
+      "quantity": 1
     }
   ],
   "gifts_month_enabled": true
