@@ -52,58 +52,7 @@
     }
   ],
   "gifts_enabled": true,
-  "gifts_week": [
-    {
-      "user_id": 32602400,
-      "username": "Thekoa1a",
-      "quantity": 156
-    },
-    {
-      "user_id": 4955749,
-      "username": "RonenGG",
-      "quantity": 100
-    },
-    {
-      "user_id": 79717253,
-      "username": "OmriMizrahi",
-      "quantity": 41
-    },
-    {
-      "user_id": 103807498,
-      "username": "Macabitelaviv",
-      "quantity": 40
-    },
-    {
-      "user_id": 77249287,
-      "username": "Redeye1yt",
-      "quantity": 34
-    },
-    {
-      "user_id": 8692852,
-      "username": "PedroFederer",
-      "quantity": 25
-    },
-    {
-      "user_id": 83913673,
-      "username": "Oliverremez",
-      "quantity": 21
-    },
-    {
-      "user_id": 18063762,
-      "username": "danielchubeda1",
-      "quantity": 20
-    },
-    {
-      "user_id": 99952204,
-      "username": "benic1",
-      "quantity": 20
-    },
-    {
-      "user_id": 76777606,
-      "username": "vortex_svr",
-      "quantity": 19
-    }
-  ],
+  "gifts_week": [],
   "gifts_week_enabled": true,
   "gifts_month": [
     {
