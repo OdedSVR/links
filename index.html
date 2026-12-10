@@ -628,6 +628,46 @@ html.scrolling :is(.orb,.pod2){animation-play-state:paused}
 
 .frame .sec__head .sec__intro{color:#efe6ff}
 .frame--night .links{margin-top:10px}
+/* Roblox — clean slate with tilted tiles */
+.frame--roblox{background:linear-gradient(180deg,#1d2026 0%,#272b33 55%,#393f4a 100%);padding-block:clamp(70px,8vw,110px)}
+.frame--roblox .kicker{color:#fff;gap:8px}
+.frame--roblox .h2 em{color:#ff4b42}
+.rb-logo{width:16px;height:16px;color:#fff}
+.rb-tiles{position:absolute;inset:0;z-index:0;pointer-events:none}
+.rb-tiles span{position:absolute;left:var(--x);top:var(--y);width:var(--s);aspect-ratio:1;border-radius:14%;transform:rotate(var(--r));background:rgba(255,255,255,.04);box-shadow:inset 0 0 0 2px rgba(255,255,255,.07)}
+.rb-tiles span::after{content:"";position:absolute;inset:34%;border-radius:12%;background:rgba(255,255,255,.05)}
+.rb-links .link{background:#2f343d}
+.rb-links .link::after{background:#2f343d}
+.rb-links .link b{color:#fff}
+.rb-links .link small{color:#b8bfcc}
+.rb-soon{cursor:default;opacity:.85}
+.rb-soon:hover .app{transform:none}
+/* Hover lift — ID selector + !important so it still animates when the a11y "stop animations" / "calm" modes kill transitions */
+html body #roblox .rb-links>.link{transition:transform 420ms cubic-bezier(.34,1.45,.64,1),box-shadow 420ms cubic-bezier(.22,1,.36,1)!important;will-change:transform}
+html body #roblox .rb-links>.link.reveal.is-in{transition:transform 420ms cubic-bezier(.34,1.45,.64,1),box-shadow 420ms cubic-bezier(.22,1,.36,1),opacity var(--t-in) var(--ease)!important}
+html body #roblox .rb-links>.link:hover{transform:translate3d(0,-10px,0)!important;box-shadow:0 0 0 2px var(--ink),0 16px 0 var(--ink),0 0 0 6px color-mix(in srgb,var(--lc) 35%,transparent)}
+.rb-badge{margin-inline-start:auto;flex:none;font-size:11px;font-weight:800;letter-spacing:.14em;padding:4px 10px;border-radius:8px;background:#00b06f;color:#04140c;box-shadow:0 0 0 2px var(--ink)}
+/* Roblox gallery */
+.rb-gal{margin-top:clamp(22px,3vw,34px)}
+.rb-gal__view{position:relative;aspect-ratio:16/9;border-radius:24px;overflow:hidden;background:#15171b;box-shadow:0 0 0 2px var(--ink),0 8px 0 var(--ink);touch-action:pan-y}
+.rb-gal__img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;visibility:hidden;user-select:none;-webkit-user-drag:none}
+.rb-gal__img.is-on{visibility:visible}
+.rb-gal__link{position:absolute;inset:0;display:block;cursor:pointer;-webkit-user-drag:none}
+.rb-gal__link:focus-visible{outline:3px solid #fff;outline-offset:-5px;border-radius:24px}
+.rb-gal__arr{position:absolute;top:50%;z-index:2;width:48px;height:48px;margin-top:-24px;display:flex;align-items:center;justify-content:center;border:0;border-radius:14px;background:rgba(21,23,27,.72);color:#fff;cursor:pointer;box-shadow:0 0 0 2px var(--ink),0 4px 0 var(--ink);backdrop-filter:blur(6px)}
+html body #roblox .rb-gal__arr{transition:transform 260ms cubic-bezier(.34,1.45,.64,1),background 200ms ease!important}
+html body #roblox .rb-gal__arr:hover{transform:scale(1.08)!important;background:rgba(226,35,26,.9)}
+.rb-gal__arr svg{width:24px;height:24px}
+.rb-gal__arr--prev{left:14px}
+.rb-gal__arr--next{right:14px}
+.rb-gal__dots{position:absolute;left:50%;bottom:14px;z-index:2;transform:translateX(-50%);display:flex;gap:8px;padding:7px 10px;border-radius:999px;background:rgba(21,23,27,.6);backdrop-filter:blur(6px)}
+.rb-gal__dot{width:10px;height:10px;padding:0;border:0;border-radius:999px;background:rgba(255,255,255,.45);cursor:pointer}
+html body #roblox .rb-gal__dot{transition:width 300ms cubic-bezier(.22,1,.36,1),background 200ms ease!important}
+html body #roblox .rb-gal__dot.is-on{width:26px;background:#fff}
+.rb-gal__arr:focus-visible,.rb-gal__dot:focus-visible{outline:3px solid #fff;outline-offset:2px}
+@media (max-width:600px){.rb-gal__view{border-radius:16px}.rb-gal__arr{width:38px;height:38px;margin-top:-19px;border-radius:11px}.rb-gal__arr--prev{left:8px}.rb-gal__arr--next{right:8px}.rb-gal__dots{bottom:8px}}
+@media (max-width:860px){.rb-links{grid-template-columns:1fr 1fr}}
+@media (max-width:600px){.rb-links{grid-template-columns:1fr}}
 
 
 /* hero: pod sits above the title — never behind it */
@@ -1549,6 +1589,7 @@ html::-webkit-scrollbar-thumb:hover,body::-webkit-scrollbar-thumb:hover{border-w
 <li><a href="#collabs">שיתופי פעולה</a></li>
 <li><a href="#subathon-guide">מדריך לסאבתון</a></li>
 <li><a href="#links">לינקים</a></li>
+<li><a href="#roblox">רובלוקס</a></li>
 <li><a href="#videos">סרטונים</a></li>
 <li><a href="#leaderboard">לידרבורד</a></li>
 <li><a href="#info">סטאפ ופקודות</a></li>
@@ -2041,6 +2082,62 @@ html::-webkit-scrollbar-thumb:hover,body::-webkit-scrollbar-thumb:hover{border-w
 </header>
 <div class="links" id="linksGrid"></div>
 </div>
+</div>
+</section>
+<!-- ROBLOX — SVR Production -->
+<section aria-labelledby="rbH" class="sec frame frame--roblox" id="roblox">
+<div aria-hidden="true" class="rb-tiles"><span style="--x:8%;--y:14%;--s:90px;--r:14deg"></span><span style="--x:84%;--y:10%;--s:60px;--r:-10deg"></span><span style="--x:72%;--y:62%;--s:120px;--r:18deg"></span><span style="--x:4%;--y:70%;--s:70px;--r:-16deg"></span><span style="--x:44%;--y:82%;--s:50px;--r:12deg"></span></div>
+<div class="wrap">
+<header class="sec__head sec__head--start">
+<span class="kicker reveal"><svg aria-hidden="true" class="rb-logo" viewbox="0 0 24 24"><path d="M5.2 1 1 18.8 18.8 23 23 5.2Z" fill="currentColor"></path><path d="M9.6 8.4 15.6 9.8 14.2 15.8 8.2 14.4Z" fill="var(--ink)"></path></svg>Roblox</span>
+<h2 class="h2 h2--xl reveal" id="rbH">המשחק <em>ברובלוקס</em></h2>
+<p class="sec__intro reveal">SVR Production — הצטרפו לקהילה, לדיסקורד ולמשחק.</p>
+</header>
+<div class="links rb-links">
+<a class="link reveal" style="--lc:#e2231a" href="https://www.roblox.com/communities/781797152/SVR-Production#!/about" target="_blank" rel="noopener"><span class="led" aria-hidden="true"></span>
+<span class="app" aria-hidden="true" style="--tile:#e2231a"><span class="app__tile"></span><span class="app__glyph"><svg fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.4" viewbox="0 0 24 24"><circle cx="9" cy="8" r="3.2"></circle><path d="M3 19c.6-3.4 3-5.2 6-5.2s5.4 1.8 6 5.2"></path><path d="M16 5.2a3 3 0 0 1 0 5.6M18 13.9c1.7.7 2.7 2.4 3 5.1"></path></svg></span></span>
+<span><b>Community</b><small>SVR Production</small></span><svg aria-hidden="true" class="link__arr" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.6" viewbox="0 0 24 24"><path d="M17 7 7 17M8 7h9v9"></path></svg></a>
+<a class="link reveal" style="--lc:#5865f2" href="https://discord.gg/VwHVamKBRn" target="_blank" rel="noopener"><span class="led" aria-hidden="true" style="animation-delay:-.73s"></span>
+<span class="app" aria-hidden="true" style="--tile:#5865f2"><span class="app__tile"></span><span class="app__glyph"><svg fill="#fff" viewbox="0 0 24 24"><path d="M19.3 5.3A16.6 16.6 0 0 0 15.2 4l-.5 1a15.4 15.4 0 0 0-5.4 0l-.5-1a16.6 16.6 0 0 0-4.1 1.3C2.1 9.2 1.4 13 1.7 16.7a16.7 16.7 0 0 0 5.1 2.6l1.1-1.8a10.8 10.8 0 0 1-1.7-.8l.4-.3a11.9 11.9 0 0 0 10.8 0l.4.3c-.5.3-1.1.6-1.7.8l1.1 1.8a16.6 16.6 0 0 0 5.1-2.6c.4-4.3-.7-8-3-11.4ZM8.7 14.5c-1 0-1.8-.9-1.8-2s.8-2 1.8-2 1.8.9 1.8 2-.8 2-1.8 2Zm6.6 0c-1 0-1.8-.9-1.8-2s.8-2 1.8-2 1.8.9 1.8 2-.8 2-1.8 2Z"></path></svg></span></span>
+<span><b>Discord</b><small>שרת המשחק</small></span><svg aria-hidden="true" class="link__arr" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.6" viewbox="0 0 24 24"><path d="M17 7 7 17M8 7h9v9"></path></svg></a>
+<a class="link reveal" style="--lc:#00b06f" href="https://www.roblox.com/games/122128732542427/Clean-Em-All" target="_blank" rel="noopener"><span class="led" aria-hidden="true" style="animation-delay:-1.46s"></span>
+<span class="app" aria-hidden="true" style="--tile:#00b06f"><span class="app__tile"></span><span class="app__glyph"><svg fill="#fff" fill-rule="evenodd" viewbox="0 0 24 24"><path d="M5.2 1 1 18.8 18.8 23 23 5.2ZM9.6 8.4 15.6 9.8 14.2 15.8 8.2 14.4Z"></path></svg></span></span>
+<span><b>Game</b><small>המשחק ברובלוקס</small></span><svg aria-hidden="true" class="link__arr" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.6" viewbox="0 0 24 24"><path d="M17 7 7 17M8 7h9v9"></path></svg></a>
+</div>
+<div class="rb-gal reveal" id="rbGal" aria-roledescription="קרוסלה" aria-label="תמונות מהמשחק" role="region">
+<div class="rb-gal__view" dir="ltr">
+<a class="rb-gal__link" href="https://www.roblox.com/games/122128732542427/Clean-Em-All" target="_blank" rel="noopener" draggable="false" aria-label="פתיחת המשחק ברובלוקס">
+<img class="rb-gal__img is-on" src="./roblox-3.webp" alt="כריש קוביות בולע דמות רובלוקס" width="1920" height="1080" decoding="async">
+<img class="rb-gal__img" src="./roblox-4.webp" alt="ערימת דמויות מצחיקות ליד בית, שואב מערבולת בפעולה" width="2000" height="1116" loading="lazy" decoding="async">
+<img class="rb-gal__img" src="./roblox-1.webp" alt="מכניסים דמויות למגרסה ומקבלים 5,000 דולר" width="1920" height="1080" loading="lazy" decoding="async">
+<img class="rb-gal__img" src="./roblox-2.webp" alt="שחקן שוטף מפלצת בוץ ענקית במכונת מים" width="1920" height="1080" loading="lazy" decoding="async">
+</a>
+<button class="rb-gal__arr rb-gal__arr--prev" type="button" aria-label="לתמונה הקודמת"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.8" viewbox="0 0 24 24"><path d="M15 5l-7 7 7 7"></path></svg></button>
+<button class="rb-gal__arr rb-gal__arr--next" type="button" aria-label="לתמונה הבאה"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.8" viewbox="0 0 24 24"><path d="M9 5l7 7-7 7"></path></svg></button>
+<div class="rb-gal__dots"></div>
+</div>
+</div>
+<script>
+/* Roblox gallery — slides in the chosen direction via WAAPI, so it still animates when a11y modes disable CSS transitions */
+(()=>{const g=document.getElementById('rbGal');if(!g)return;
+  const imgs=[...g.querySelectorAll('.rb-gal__img')],dotsEl=g.querySelector('.rb-gal__dots');let cur=0,busy=false;
+  const dots=imgs.map((_,i)=>{const b=document.createElement('button');b.type='button';b.className='rb-gal__dot';b.setAttribute('aria-label','תמונה '+(i+1)+' מתוך '+imgs.length);b.addEventListener('click',()=>go(i,i>cur?1:-1));dotsEl.appendChild(b);return b});
+  const sync=()=>dots.forEach((d,i)=>{d.classList.toggle('is-on',i===cur);d.setAttribute('aria-current',i===cur?'true':'false')});
+  function go(n,dir){n=(n+imgs.length)%imgs.length;if(n===cur||busy)return;busy=true;
+    const out=imgs[cur],inn=imgs[n],o={duration:560,easing:'cubic-bezier(.22,1,.36,1)'};
+    inn.classList.add('is-on');
+    out.animate([{transform:'translateX(0)'},{transform:`translateX(${-dir*100}%)`}],o);
+    inn.animate([{transform:`translateX(${dir*100}%)`},{transform:'translateX(0)'}],o).finished.catch(()=>{}).then(()=>{out.classList.remove('is-on');busy=false});
+    cur=n;sync()}
+  g.querySelector('.rb-gal__arr--prev').addEventListener('click',()=>go(cur-1,-1));
+  g.querySelector('.rb-gal__arr--next').addEventListener('click',()=>go(cur+1,1));
+  let sx=null,swiped=false;const v=g.querySelector('.rb-gal__view');
+  v.addEventListener('pointerdown',e=>{swiped=false;if(e.pointerType!=='mouse')sx=e.clientX});
+  v.addEventListener('pointerup',e=>{if(sx===null)return;const dx=e.clientX-sx;sx=null;if(Math.abs(dx)>40){swiped=true;dx<0?go(cur+1,1):go(cur-1,-1)}});
+  /* A swipe changes the slide; only a tap opens the game */
+  g.querySelector('.rb-gal__link').addEventListener('click',e=>{if(swiped){e.preventDefault();swiped=false}});
+  sync()})();
+</script>
 </div>
 </section>
 <!-- VIDEOS — red desert + compass -->
@@ -2801,7 +2898,9 @@ if(!RM&&!LITE&&FINE){loadLib('lenis').then(()=>{
   });
   addEventListener('pageshow',wake);wake();
 }).catch(()=>{})}
-function goTo(hash){ const el=$(hash); if(!el) return; if(lenis) lenis.scrollTo(el,{offset:-80}); else el.scrollIntoView({behavior:RM?'auto':'smooth'}); }
+/* Eased, distance-scaled glide for nav jumps (smoother than the default lerp chase). */
+const glideEase=t=>t<.5?4*t*t*t:1-Math.pow(-2*t+2,3)/2;
+function goTo(hash){ const el=$(hash); if(!el) return; if(lenis){ const dist=Math.abs(el.getBoundingClientRect().top-80); lenis.scrollTo(el,{offset:-80,duration:Math.min(1.8,Math.max(.9,dist/2600)),easing:glideEase}); } else el.scrollIntoView({behavior:RM?'auto':'smooth'}); }
 $$('a[href^="#"]').forEach(a=>a.addEventListener('click',e=>{const h=a.getAttribute('href');if(h.length>1&&$(h)){e.preventDefault();goTo(h)}}));
 
 /* Section navigation stays in this document without creating URL/history entries. */
