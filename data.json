@@ -31,14 +31,14 @@
       "quantity": 1042
     },
     {
+      "user_id": 36321413,
+      "username": "absolute_alamo",
+      "quantity": 665
+    },
+    {
       "user_id": 83913673,
       "username": "Oliverremez",
       "quantity": 639
-    },
-    {
-      "user_id": 36321413,
-      "username": "absolute_alamo",
-      "quantity": 504
     },
     {
       "user_id": 56982139,
@@ -53,6 +53,16 @@
   ],
   "gifts_enabled": true,
   "gifts_week": [
+    {
+      "user_id": 36321413,
+      "username": "absolute_alamo",
+      "quantity": 161
+    },
+    {
+      "user_id": 79717253,
+      "username": "OmriMizrahi",
+      "quantity": 35
+    },
     {
       "user_id": 1167422,
       "username": "B4rino",
@@ -69,19 +79,19 @@
       "quantity": 15
     },
     {
-      "user_id": 99952204,
-      "username": "benic1",
-      "quantity": 10
-    },
-    {
       "user_id": 88575794,
       "username": "Yishaias",
       "quantity": 10
     },
     {
-      "user_id": 2757848,
-      "username": "thebigSheshMan",
-      "quantity": 5
+      "user_id": 99952204,
+      "username": "benic1",
+      "quantity": 10
+    },
+    {
+      "user_id": 113045633,
+      "username": "1St3pBr0",
+      "quantity": 6
     },
     {
       "user_id": 49794246,
@@ -89,37 +99,32 @@
       "quantity": 5
     },
     {
-      "user_id": 8436488,
-      "username": "OdedSVR",
+      "user_id": 2757848,
+      "username": "thebigSheshMan",
       "quantity": 5
-    },
-    {
-      "user_id": 79717253,
-      "username": "OmriMizrahi",
-      "quantity": 5
-    },
-    {
-      "user_id": 83913673,
-      "username": "Oliverremez",
-      "quantity": 3
     }
   ],
   "gifts_week_enabled": true,
   "gifts_month": [
+    {
+      "user_id": 36321413,
+      "username": "absolute_alamo",
+      "quantity": 161
+    },
     {
       "user_id": 32602400,
       "username": "Thekoa1a",
       "quantity": 156
     },
     {
+      "user_id": 79717253,
+      "username": "OmriMizrahi",
+      "quantity": 61
+    },
+    {
       "user_id": 77249287,
       "username": "Redeye1yt",
       "quantity": 34
-    },
-    {
-      "user_id": 79717253,
-      "username": "OmriMizrahi",
-      "quantity": 31
     },
     {
       "user_id": 88575794,
@@ -150,11 +155,6 @@
       "user_id": 78743698,
       "username": "Gutman02",
       "quantity": 15
-    },
-    {
-      "user_id": 83913673,
-      "username": "Oliverremez",
-      "quantity": 14
     }
   ],
   "gifts_month_enabled": true
