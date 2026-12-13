@@ -54,9 +54,24 @@
   "gifts_enabled": true,
   "gifts_week": [
     {
+      "user_id": 85849766,
+      "username": "avishay13",
+      "quantity": 2
+    },
+    {
+      "user_id": 115934486,
+      "username": "ronel1002007",
+      "quantity": 2
+    },
+    {
       "user_id": 132054093,
       "username": "lIelIloko",
       "quantity": 2
+    },
+    {
+      "user_id": 67708703,
+      "username": "HilaiCohen",
+      "quantity": 1
     }
   ],
   "gifts_week_enabled": true,
