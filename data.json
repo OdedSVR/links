@@ -54,6 +54,31 @@
   "gifts_enabled": true,
   "gifts_week": [
     {
+      "user_id": 8693372,
+      "username": "PsyQR",
+      "quantity": 25
+    },
+    {
+      "user_id": 79717253,
+      "username": "OmriMizrahi",
+      "quantity": 20
+    },
+    {
+      "user_id": 78743698,
+      "username": "Gutman02",
+      "quantity": 10
+    },
+    {
+      "user_id": 130716693,
+      "username": "meow_yonos1",
+      "quantity": 2
+    },
+    {
+      "user_id": 132054093,
+      "username": "lIelIloko",
+      "quantity": 2
+    },
+    {
       "user_id": 85849766,
       "username": "avishay13",
       "quantity": 2
@@ -61,11 +86,6 @@
     {
       "user_id": 115934486,
       "username": "ronel1002007",
-      "quantity": 2
-    },
-    {
-      "user_id": 132054093,
-      "username": "lIelIloko",
       "quantity": 2
     },
     {
@@ -89,16 +109,16 @@
     {
       "user_id": 78743698,
       "username": "Gutman02",
-      "quantity": 139
-    },
-    {
-      "user_id": 83913673,
-      "username": "Oliverremez",
-      "quantity": 75
+      "quantity": 149
     },
     {
       "user_id": 79717253,
       "username": "OmriMizrahi",
+      "quantity": 95
+    },
+    {
+      "user_id": 83913673,
+      "username": "Oliverremez",
       "quantity": 75
     },
     {
@@ -117,8 +137,8 @@
       "quantity": 27
     },
     {
-      "user_id": 116423212,
-      "username": "megadodoking",
+      "user_id": 8693372,
+      "username": "PsyQR",
       "quantity": 25
     },
     {
