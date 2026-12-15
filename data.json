@@ -33,7 +33,7 @@
     {
       "user_id": 83913673,
       "username": "Oliverremez",
-      "quantity": 700
+      "quantity": 775
     },
     {
       "user_id": 36321413,
@@ -54,44 +54,54 @@
   "gifts_enabled": true,
   "gifts_week": [
     {
+      "user_id": 83913673,
+      "username": "Oliverremez",
+      "quantity": 75
+    },
+    {
+      "user_id": 79717253,
+      "username": "OmriMizrahi",
+      "quantity": 36
+    },
+    {
       "user_id": 8693372,
       "username": "PsyQR",
       "quantity": 25
     },
     {
-      "user_id": 79717253,
-      "username": "OmriMizrahi",
-      "quantity": 20
-    },
-    {
       "user_id": 78743698,
       "username": "Gutman02",
-      "quantity": 10
+      "quantity": 18
     },
     {
-      "user_id": 130716693,
-      "username": "meow_yonos1",
-      "quantity": 2
+      "user_id": 78027298,
+      "username": "UNDER1208M",
+      "quantity": 9
     },
     {
-      "user_id": 132054093,
-      "username": "lIelIloko",
-      "quantity": 2
+      "user_id": 3470856,
+      "username": "blackshark2",
+      "quantity": 5
+    },
+    {
+      "user_id": 67509399,
+      "username": "LR_B",
+      "quantity": 5
+    },
+    {
+      "user_id": 78520501,
+      "username": "Adiel2007",
+      "quantity": 5
+    },
+    {
+      "user_id": 115934486,
+      "username": "ronel1002007",
+      "quantity": 3
     },
     {
       "user_id": 85849766,
       "username": "avishay13",
       "quantity": 2
-    },
-    {
-      "user_id": 115934486,
-      "username": "ronel1002007",
-      "quantity": 2
-    },
-    {
-      "user_id": 67708703,
-      "username": "HilaiCohen",
-      "quantity": 1
     }
   ],
   "gifts_week_enabled": true,
@@ -102,24 +112,24 @@
       "quantity": 166
     },
     {
+      "user_id": 78743698,
+      "username": "Gutman02",
+      "quantity": 157
+    },
+    {
       "user_id": 32602400,
       "username": "Thekoa1a",
       "quantity": 156
     },
     {
-      "user_id": 78743698,
-      "username": "Gutman02",
-      "quantity": 149
+      "user_id": 83913673,
+      "username": "Oliverremez",
+      "quantity": 150
     },
     {
       "user_id": 79717253,
       "username": "OmriMizrahi",
-      "quantity": 95
-    },
-    {
-      "user_id": 83913673,
-      "username": "Oliverremez",
-      "quantity": 75
+      "quantity": 111
     },
     {
       "user_id": 77249287,
@@ -137,13 +147,13 @@
       "quantity": 27
     },
     {
-      "user_id": 8693372,
-      "username": "PsyQR",
+      "user_id": 116423212,
+      "username": "megadodoking",
       "quantity": 25
     },
     {
-      "user_id": 1167422,
-      "username": "B4rino",
+      "user_id": 8693372,
+      "username": "PsyQR",
       "quantity": 25
     }
   ],
