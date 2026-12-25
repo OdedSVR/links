@@ -18,7 +18,7 @@
     {
       "user_id": 67453019,
       "username": "natanelf",
-      "quantity": 1230
+      "quantity": 1240
     },
     {
       "user_id": 81432977,
@@ -54,24 +54,24 @@
   "gifts_enabled": true,
   "gifts_week": [
     {
+      "user_id": 67453019,
+      "username": "natanelf",
+      "quantity": 10
+    },
+    {
       "user_id": 83593751,
       "username": "ezra2032",
       "quantity": 10
     },
     {
-      "user_id": 100752060,
-      "username": "CatK1ll3r",
+      "user_id": 79717253,
+      "username": "OmriMizrahi",
       "quantity": 5
     },
     {
-      "user_id": 79955065,
-      "username": "Farfour_Chill",
-      "quantity": 1
-    },
-    {
-      "user_id": 89935315,
-      "username": "eylon1",
-      "quantity": 1
+      "user_id": 100752060,
+      "username": "CatK1ll3r",
+      "quantity": 5
     },
     {
       "user_id": 90028207,
@@ -91,6 +91,16 @@
     {
       "user_id": 79379817,
       "username": "FISH100",
+      "quantity": 1
+    },
+    {
+      "user_id": 79955065,
+      "username": "Farfour_Chill",
+      "quantity": 1
+    },
+    {
+      "user_id": 89935315,
+      "username": "eylon1",
       "quantity": 1
     }
   ],
@@ -119,7 +129,7 @@
     {
       "user_id": 79717253,
       "username": "OmriMizrahi",
-      "quantity": 131
+      "quantity": 136
     },
     {
       "user_id": 77249287,
