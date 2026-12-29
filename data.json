@@ -8,7 +8,7 @@
     {
       "user_id": 79152945,
       "username": "mrdavid465",
-      "quantity": 1750
+      "quantity": 1760
     },
     {
       "user_id": 89935315,
@@ -52,7 +52,18 @@
     }
   ],
   "gifts_enabled": true,
-  "gifts_week": [],
+  "gifts_week": [
+    {
+      "user_id": 79989936,
+      "username": "Meliodas443",
+      "quantity": 25
+    },
+    {
+      "user_id": 79152945,
+      "username": "mrdavid465",
+      "quantity": 10
+    }
+  ],
   "gifts_week_enabled": true,
   "gifts_month": [
     {
@@ -81,14 +92,14 @@
       "quantity": 136
     },
     {
+      "user_id": 79152945,
+      "username": "mrdavid465",
+      "quantity": 40
+    },
+    {
       "user_id": 77249287,
       "username": "Redeye1yt",
       "quantity": 34
-    },
-    {
-      "user_id": 79152945,
-      "username": "mrdavid465",
-      "quantity": 30
     },
     {
       "user_id": 88575794,
@@ -96,8 +107,8 @@
       "quantity": 27
     },
     {
-      "user_id": 116423212,
-      "username": "megadodoking",
+      "user_id": 79989936,
+      "username": "Meliodas443",
       "quantity": 25
     },
     {
